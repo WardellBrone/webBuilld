@@ -1,0 +1,20 @@
+{
+  "name": "webbuilld-bot",
+  "version": "1.0.0",
+  "description": "A Discord bot for the webBuilld community",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "deploy-commands": "node src/deploy-commands.js"
+  },
+  "keywords": ["discord", "bot", "webbuilld"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.4.7"
+  },
+  "overrides": {
+    "undici": "^6.23.0"
+  }
+}
